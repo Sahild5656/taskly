@@ -1,0 +1,51 @@
+.signup-container {
+    height: 100vh;
+    background-color: #f8f9fa;
+  }
+  
+  .signup-box {
+    max-width: 1000px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+  
+  .left-panel {
+    background-color: #766df4;
+    flex: 1;
+    min-height: 400px;
+    text-align: center;
+  }
+  
+  .right-panel {
+    flex: 1;
+    background-color: #fff;
+    border-left: 1px solid #eaeaea;
+  }
+  
+  .language-select {
+    font-size: 14px;
+    color: #6c757d;
+  }
+  
+  .toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+  
+  .social-icons i {
+    font-size: 20px;
+    cursor: pointer;
+    color: #666;
+  }
+  
+  .social-icons i:hover {
+    color: #000;
+  }
+  .left-panel{
+    background-color: #766df4;
+  }

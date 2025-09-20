@@ -1,0 +1,26 @@
+.auth-container {
+    background: #f0f2f5;
+  }
+  
+  .auth-box {
+    max-width: 900px;
+    border-radius: 15px;
+    overflow: hidden;
+  }
+  
+  .auth-left {
+    background: linear-gradient(to right, #3bb78f, #0bab64);
+    color: white;
+  }
+  .password-toggle-icon {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+    font-size: 1.1rem;
+  }
+  .main__login{
+    margin-top: 150px;
+  }

@@ -1,0 +1,15 @@
+.main-text,
+.bottom .main-text {
+  font-size: 16px;
+  color: #c5c3c3 !important;
+  padding: 0px 10px;
+}
+.sidebar .bottom {
+  border-top: 1px solid #91969e;
+}
+.main-dashboard,
+.sidebar .bottom {
+  padding: 30px 0px !important;
+}
+
+
